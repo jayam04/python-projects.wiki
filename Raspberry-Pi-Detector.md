@@ -1,5 +1,6 @@
 # Raspberry Pi Detector
 Originally by @bupboi1337
+Note: This program is licenced under GPL V3.
 
 ### Description
 Raspberry Pi Detector is a python script designed to attempt to find a Raspberry Pi connected to your local network. It works by using the os module to send a ping request to the default local address of a Raspberry Pi (raspberrypi.local). If the ping request succeeds then it will say it found a Raspberry Pi. If the ping request fails it will inform the user that there is probably not a Raspberry Pi on their network.
@@ -9,4 +10,5 @@ If the Raspberry Pi local address gets changed or disabled the program will not 
 
 ### Credits
 Creator - @bupboi1337
-Editors:  
+Editors can put their GitHub Username below:  
+
