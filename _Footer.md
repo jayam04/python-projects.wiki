@@ -1,1 +1,0 @@
-[Index](https://github.com/JymPatel/Python3-FirstEdition/wiki/Index)
