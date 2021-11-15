@@ -4,5 +4,5 @@
 [Raspberry Pi Detector](https://github.com/JymPatel/Python3-FirstEdition/wiki/Raspberry-Pi-Detector)  
 
 ### Etc.
-[Q&A](https://github.com/JymPatel/Python3-FirstEdition/wiki/Q&A)
+[Q&A](https://github.com/JymPatel/Python3-FirstEdition/wiki/Q&A)  
 [Index](https://github.com/JymPatel/Python3-FirstEdition/wiki/Index)
