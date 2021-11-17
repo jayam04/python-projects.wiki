@@ -1,2 +1,3 @@
 # Welcome to the Python3-FirstEdition wiki!  
-On this wiki we describe the programs in this repo!
+If you have questions I would read the Q&A Page [here](https://github.com/JymPatel/Python3-FirstEdition/wiki/Q&A).  
+Also this uses GPL V3 so yeah
