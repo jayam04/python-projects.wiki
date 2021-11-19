@@ -12,7 +12,7 @@ Q: I have a question not listed in this Q&A, Where do I put it?
 A: Make a issue if its a small question or a Discussion if its a big question. 
 
 Q: What licence does this use and why?  
-A: The Gnu Public Licence Version 3.0 because User Freedom is Key and because open source = good.  
+A: The GNU Public Licence Version 3.0 because User Freedom is Key and because open source = good.  
 
 Q: I want to contribute my own program, How do I do that?  
-A: Read the contributing guidelines (Work In Progress)
+A: Read the contributing guidelines
