@@ -2,7 +2,6 @@
 ### Programs
 [Equations](https://github.com/JymPatel/Python3-FirstEdition/wiki/Equations)  
 [Raspberry Pi Detector](https://github.com/JymPatel/Python3-FirstEdition/wiki/Raspberry-Pi-Detector)  
-[Areas](https://github.com/JymPatel/Python3-FirstEdition/wiki/Areas)  
 [Box](https://github.com/JymPatel/Python-FirstEdition/wiki/box)  
 
 ### Etc.
