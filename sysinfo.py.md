@@ -1,3 +1,6 @@
-### By @bupboi1337
+### about
+[sysinfo]() uses platform library and prints about OS, OS Version, Processor.  
+But you can also get more information using platform doing some modifications
 
-sysinfo uses platform library and prints about OS, Processor.
+### credits
+By [@bupboi1337](https://github.com/bupboi1337)
