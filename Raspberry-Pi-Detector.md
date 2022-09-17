@@ -1,4 +1,4 @@
-Originally by @bupboi1337  
+Originally by [@bupboi1337](https://github.com/bupboi1337)  
 Note: This program is licenced under GPL V3.  
 
 ---
